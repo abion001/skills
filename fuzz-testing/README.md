@@ -55,7 +55,7 @@ The reviewer should flag 99 and leave files untouched. To request repairs, try â
 
 - **PASS** requires 2â€“5 consecutive independent rounds by risk. Parallel checks count together as one round. **FAIL** means a confirmed blocking defect remains.
 - **BLOCKED** means a prerequisite such as an independent reviewer is missing. **INCOMPLETE** means work remains or resources ran out.
-- Writable reviews keep minimal progress in the target project's `.fuzz-testing/review.md`. Keep this local. Read-only reviews report in chat.
+- Writable reviews keep minimal progress in the target project's `.fuzz-testing/review.md`. Keep this local. Read-only reviews report in chat. To resume one in a new session, provide the previous conversation or report. If the version or clean streak cannot be verified, counting restarts at zero.
 - The host supplies tools, permissions and fresh sessions. If another agent cannot be reached, expect a handoff for the repair. No background worker is bundled.
 
 [MIT License](LICENSE)
