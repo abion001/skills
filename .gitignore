@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.fuzz-testing/
+work/
+outputs/
+upgrade.md
+references/*
+!references/strategies.md
+!references/coordination.md
+.env
+.env.*
