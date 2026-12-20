@@ -1,6 +1,6 @@
 # Agent Skills
 
-[中文](README.zh-CN.md) · [MIT](LICENSE)
+[MIT](LICENSE)
 
 | Skill | Purpose |
 | --- | --- |
@@ -10,10 +10,6 @@
 
 ```text
 Install abion001/skills/fuzz-testing
-```
-
-```text
-帮我安装 abion001/skills/fuzz-testing
 ```
 
 If your agent needs a full URL, send [the skill directory](https://github.com/abion001/skills/tree/main/fuzz-testing).

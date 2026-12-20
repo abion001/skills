@@ -1,8 +1,8 @@
-# 协作与恢复
+# Coordination and recovery
 
-- 只在授权范围内按项目、任务和时间定位会话。先提取用户要求，盲验后再核声明和操作记录，缺原话标推断。勿读无关历史或传递凭据。
-- 当前会话跟踪历史、计数、集成。按需并行不同视角，优先不同模型。新审核者只收需求、基线、目标版本和只读范围，独立实测回证，不再委派，盲验前避开 review.md 等含结论的记录。终审盲验后再补历史。
-- 尊重指定角色与权限。优先原生工具，核准项目、会话与回执。依次尝试原执行会话、同宿主新会话、其他宿主、本地子 Agent、自修后独立复核。不可接入时给可复制返工单。仅宿主支持时后台续跑，不虚报派发。
-- 返工单沿用缺陷记录，加目标版本、不可牺牲项和所需证据。允许反证，争议交独立裁判复现，意图交用户。相关写入串行，独立修改隔离后统一集成复验。倒退时在副本恢复较优版本，不覆盖用户改动。
-- 同错连续失败依次补证、换方案、新上下文查因、换执行者、独立评估。无新路径停该分支。守预算，额度不足留进度，继续其他可做项。
-- 交接记需求、版本（含未提交变更）、各轮独立回执及对应证据、参与者、轮次、缺陷状态、证据位置、争议与豁免、下一步和可得用量耗时。恢复先核对，版本不明或无法证明连续通过则从零计。
+- Locate authorized sessions by project, task and time. Extract user requirements first. Check claims and activity only after blind review. Label inferred requirements. Avoid unrelated history and never share credentials.
+- The lead session tracks history, rounds and integration. Parallelize independent perspectives as useful, preferably across models. Give fresh reviewers only requirements, baseline, target version and read-only scope. Require their own tests and evidence, no further delegation and no prior conclusions from files such as review.md. Share history after the final blind check.
+- Honor assigned roles and permissions. Prefer native tools and verify the project, session and actual response. Try the original worker session, a new session on the same host, another host, a local subagent, then self-repair with independent review. If unavailable, provide a copyable repair request. Run in the background only when supported. Never claim an unconfirmed dispatch.
+- Include the finding, target version, behavior to preserve and required evidence in repair requests. Accept counterevidence. Send disputes to an independent reviewer for reproduction and questions of intent to the user. Serialize overlapping edits. Isolate independent edits, integrate and retest together. Recover better versions in a copy without overwriting user changes.
+- For successive failures of the same fix, add evidence, change approach, investigate in a fresh context, replace the worker, then request an independent feasibility check. Stop that branch if no new path remains. Respect budgets, save progress when quota runs low and continue feasible work elsewhere.
+- Record requirements, version including uncommitted changes, reviewers, per-round reports and evidence locations, defect status, disputes, waivers, next steps and available time and usage data. Verify on resumption. Start at zero if the version or streak cannot be established.

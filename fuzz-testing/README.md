@@ -1,7 +1,5 @@
 # Fuzz Testing
 
-**English** · [简体中文](README.zh-CN.md)
-
 Ask an agent to challenge a completed task, reproduce defects and verify repairs. It checks the original requirements before reading the author's completion report. Use it for code, visual work, research and other deliverables.
 
 > **Start with read-only mode.** By default the skill can request or make fixes within your permissions. A review can take multiple model calls.
@@ -39,15 +37,19 @@ fuzz-testing/
 
 In a new session, use the command for your host. The delivered code below is a complete example.
 
+**Codex**
+
 ```text
 $fuzz-testing Read only. Free shipping starts at 99. Review: free = total > 99
 ```
+
+**Claude Code**
 
 ```text
 /fuzz-testing Read only. Free shipping starts at 99. Review: free = total > 99
 ```
 
-The reviewer should flag 99 and leave files untouched. To request repairs, try “Use fuzz-testing to review the checkout change, fix confirmed defects and retest.” The instructions are written in Chinese and request replies in your language.
+The reviewer should flag 99 and leave files untouched. To request repairs, try “Use fuzz-testing to review the checkout change, fix confirmed defects and retest.” The reviewer replies in your language.
 
 ## Results and limits
 
