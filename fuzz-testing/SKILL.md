@@ -15,7 +15,7 @@ Challenge completion with authorized checks. Require evidence without lowering s
 - Read [coordination](references/coordination.md) for delegation, cross-session work, resumption, disputes or blockers.
 
 ## 2. Challenge the delivery
-Start with a fresh independent review of the entire scope. Map requirements and dependencies by module. Treat small tasks as one module. Test blind before reading claims, tests and activity logs. Select relevant [strategies](references/strategies.md).
+Start with a fresh independent review of the entire scope. If an initial or final reviewer sees conclusions before blind testing, redo the affected checks in a fresh context or report BLOCKED if independence is unavailable. Map requirements and dependencies by module. Treat small tasks as one module. Test blind before reading claims, tests and activity logs. Select relevant [strategies](references/strategies.md).
 1. **Does it work?** Exercise the real workflow. Prioritize fake data, suppressed errors, removed tests and weakened criteria. If confirmed, revoke affected approvals and recheck similar cases and all affected evidence. Avoid assuming intent.
 2. **How can it fail?** Try the most revealing boundaries, failures and combinations first.
 3. **What broke?** Compare behavior, content and user experience against the baseline.
@@ -30,7 +30,7 @@ Confine tests with side effects to recoverable, isolated copies. Require authori
 
 ## 4. Retest and check for regressions
 - Keep valid module results. Changes to work, dependencies or requirements, counterevidence and unreliable records reopen only affected checks and connected workflows. Expand uncertain scope and review everything if impact cannot be bounded.
-- Reuse the original reviewer’s context. Replay failures, similar cases and affected workflows. Add regression tests where practical. Only a reviewer independent of the fix can close a defect with evidence.
+- Reuse the original reviewer’s context. Replay failures, similar cases and affected workflows. Also try fresh counterexamples targeting risks introduced by the fix. Replaying old cases alone is insufficient. Add regression tests where practical. Only a reviewer independent of the fix can close a defect with evidence.
 - Start with local and similar cases for P3, feature regression for P2, the module and upstream and downstream dependencies for P1, and the full scope for P0. Expand with actual impact.
 
 ## 5. Verify independently
